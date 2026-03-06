@@ -1,0 +1,8 @@
+# แก้ไข Path ให้ชี้เข้าไปในโฟลเดอร์ที่เราโหลดมาจริงๆ
+path: C:/Users/usEr/OneDrive/Desktop/Project/Animal_ObjectDetection/rock-paper-scissors-sxsw-14
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['paper', 'rock', 'scissors']
